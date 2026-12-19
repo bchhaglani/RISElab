@@ -72,8 +72,17 @@
     .theme p { color: var(--muted); }
     .organizers { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 1.5rem; padding: 0; margin: 1.7rem 0 0; list-style: none; }
     .organizers li { padding: .8rem 0; border-top: 1px solid var(--line); }
-    .organizers strong, .organizers span { display: block; }
-    .organizers span { color: var(--muted); }
+    .agenda { list-style: none; margin: 2rem 0 0; padding: 0; }
+    .agenda li { display: grid; grid-template-columns: 5rem minmax(10rem, .42fr) 1fr; gap: .35rem 1.2rem; border-top: 1px solid var(--line); padding: .75rem 0; align-items: baseline; }
+    .agenda span, .agenda p, .organizers span, .organizers p { color: var(--muted); }
+    .agenda span { font-variant-numeric: tabular-nums; }
+    .organizers h3 { font-size: 1.12rem; margin: .2rem 0 .45rem; }
+    .organizers span { display: block; font-size: .9rem; font-weight: 650; }
+    .organizers p { margin-top: .5rem; }
+    @media (max-width: 42rem) {
+      .agenda li { grid-template-columns: 4.3rem 1fr; }
+      .agenda p { grid-column: 2; }
+    }
     .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #dbeee4; }
     .attend-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1.2rem clamp(2rem, 5vw, 5rem); }
     .attend .button { margin-top: 1.2rem; background: var(--ink); color: var(--paper); }
@@ -93,7 +102,7 @@
       .detail-grid > div { padding: .8rem .7rem; }
       .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #9caa50; }
       .themes { grid-template-columns: 1fr; }
-      .organizers { gap: 0 .75rem; }
+      .organizers { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
@@ -145,17 +154,23 @@
           <article class="theme"><h3>Design</h3><p>How can sensing systems limit what they collect or expose while remaining useful?</p></article>
           <article class="theme"><h3>Evaluate</h3><p>How can we tell whether those protections work in practice?</p></article>
         </div>
+        <ol class="agenda" aria-label="90-minute meet-up agenda">
+          <li><span>10 min</span><strong>Opening questions</strong><p>Meet the organizers and hear the questions that frame the discussion.</p></li>
+          <li><span>20 min</span><strong>Breakout discussions</strong><p>Choose an Understand, Design, or Evaluate group and identify its most pressing challenges.</p></li>
+          <li><span>30 min</span><strong>Responsible Sensing Canvas</strong><p>Work across disciplines to map who is affected, what data is sensitive, and which protections and tests fit your scenario.</p></li>
+          <li><span>30 min</span><strong>Research priorities</strong><p>Compare the groups’ findings and prioritize open questions and opportunities to collaborate.</p></li>
+        </ol>
       </section>
       <section class="section" id="organizers" aria-labelledby="organizer-title">
         <h2 id="organizer-title">Organizers</h2>
         <ul class="organizers">
-          <li><strong>Bhawana Chhaglani</strong><span>Penn State University</span></li>
-          <li><strong>Manas Satish Bedmutha</strong><span>UC San Diego</span></li>
-          <li><strong>Jason Hong</strong><span>Carnegie Mellon University</span></li>
-          <li><strong>Tanusree Sharma</strong><span>Penn State University</span></li>
-          <li><strong>Andrew Xu</strong><span>University of Pittsburgh</span></li>
-          <li><strong>Adam Lee</strong><span>University of Pittsburgh</span></li>
-          <li><strong>Nadir Weibel</strong><span>UC San Diego</span></li>
+          <li><h3>Bhawana Chhaglani</h3><span>Penn State University</span><p>Develops privacy-aware sensing for health and wellness. Her work includes ventilation and voice-health monitoring, along with ways to limit and measure sensitive disclosures from audio.</p></li>
+          <li><h3>Manas Satish Bedmutha</h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for well-being, with interests in giving users control over privacy and understanding bias in systems that sense behavior.</p></li>
+          <li><h3>Jason I. Hong</h3><span>Carnegie Mellon University · Human-Computer Interaction Institute</span><p>Studies usable security and privacy, ubiquitous computing, and responsible AI. His work includes tools that help people understand and manage privacy risks in mobile and connected devices.</p></li>
+          <li><h3>Tanusree Sharma</h3><span>Penn State University · College of Information Sciences and Technology</span><p>Directs the HIVE Lab and works on usable security, privacy, and AI governance, with an emphasis on communities whose needs are often overlooked in technology design.</p></li>
+          <li><h3>Adam J. Lee</h3><span>University of Pittsburgh · Department of Computer Science</span><p>Studies privacy and autonomy in connected sensing systems, including how shared sensing infrastructure can provide benefits while protecting the people it observes.</p></li>
+          <li><h3>Andrew Xu</h3><span>University of Pittsburgh</span><p>Studies privacy expectations and user autonomy in IoT and sensor-rich spaces, including equitable access to the benefits of sensed data.</p></li>
+          <li><h3>Nadir Weibel</h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for social well-being, with work on privacy controls and bias in systems that sense human behavior.</p></li>
         </ul>
       </section>
     </div>
