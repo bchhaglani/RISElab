@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Responsible Sensing @ CHI | May 2027</title>
   <meta name="description" content="A CHI 2027 meet-up on privacy, agency, and trustworthy sensing. Join us in Pittsburgh for roundtables on real-world responsible sensing scenarios.">
-  <meta name="theme-color" content="#142c2e">
+  <meta name="theme-color" content="#141d38">
   <meta property="og:title" content="Responsible Sensing @ CHI">
   <meta property="og:description" content="A 90-minute CHI 2027 meet-up on privacy at the source. May 2027 · Pittsburgh, PA.">
   <meta property="og:type" content="website">
@@ -13,12 +13,12 @@
   <style>
     :root {
       color-scheme: light;
-      --ink: #142c2e;
-      --muted: #436162;
-      --paper: #f6f7ed;
-      --line: #ccd8ce;
-      --gold: #f4d88a;
-      --sand: #f2e2b9;
+      --ink: #141d38;
+      --muted: #4e5973;
+      --paper: #f7f8fc;
+      --line: #d7dfee;
+      --accent: #aebfff;
+      --eyebrow: #d7defb;
       --container: 72rem;
       font-family: "Aptos", "Segoe UI", system-ui, sans-serif;
       color: var(--ink);
@@ -28,32 +28,32 @@
     html { scroll-behavior: smooth; }
     body { margin: 0; line-height: 1.6; }
     a { color: inherit; text-underline-offset: .24em; }
-    a:focus-visible { outline: 3px solid #3a8a73; outline-offset: 5px; }
+    a:focus-visible { outline: 3px solid #5a6fc2; outline-offset: 5px; }
     h1, h2, h3, p { margin: 0; }
     h1, h2, h3 { line-height: 1.1; }
     .container { width: min(100% - 3rem, var(--container)); margin-inline: auto; }
-    .skip { position: absolute; left: 1rem; top: -10rem; background: var(--gold); color: var(--ink); padding: .6rem 1rem; z-index: 5; }
+    .skip { position: absolute; left: 1rem; top: -10rem; background: var(--accent); color: var(--ink); padding: .6rem 1rem; z-index: 5; }
     .skip:focus { top: 1rem; }
     .masthead, .hero { background: var(--ink); color: var(--paper); }
-    nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem 1.75rem; min-height: 4.5rem; border-bottom: 1px solid #42605d; }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem 1.75rem; min-height: 4.5rem; border-bottom: 1px solid #374565; }
     nav a { text-decoration: none; }
     nav a:hover, footer a:hover { text-decoration: underline; }
-    .home { color: var(--gold); font-weight: 800; }
+    .home { color: var(--accent); font-weight: 800; }
     .menu { display: flex; gap: clamp(.9rem, 3vw, 2rem); flex-wrap: wrap; font-size: .94rem; }
     .hero { overflow: hidden; }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.25rem); padding-block: clamp(3.25rem, 7vw, 6.25rem); }
     .hero-content { min-width: 0; }
-    .event-type { color: var(--sand); font-size: .87rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    .event-type { color: var(--eyebrow); font-size: .87rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
     h1 { margin-top: 1.05rem; font-size: clamp(2.75rem, 6.3vw, 5.6rem); font-weight: 850; letter-spacing: -.075em; line-height: .98; }
-    h1 span { display: block; color: var(--gold); }
-    .subtitle { max-width: 31rem; margin-top: 1.65rem; color: #e9f4ec; font-size: clamp(1.12rem, 2.4vw, 1.55rem); line-height: 1.45; }
-    .button { display: inline-flex; align-items: center; min-height: 3rem; padding: .64rem 1.15rem; font-weight: 750; text-decoration: none; border-radius: .25rem; color: var(--ink); background: var(--gold); }
-    .button:hover { background: #ffe9ab; }
+    h1 span { display: block; color: var(--accent); }
+    .subtitle { max-width: 31rem; margin-top: 1.65rem; color: #e4e9fb; font-size: clamp(1.12rem, 2.4vw, 1.55rem); line-height: 1.45; }
+    .button { display: inline-flex; align-items: center; min-height: 3rem; padding: .64rem 1.15rem; font-weight: 750; text-decoration: none; border-radius: .25rem; color: var(--ink); background: var(--accent); }
+    .button:hover { background: #d2dbff; }
     .hero .button { margin-top: 1.8rem; }
-    .hero-photo { display: block; width: 100%; height: auto; border: 1px solid #4c706a; border-radius: .35rem; }
-    .details { background: var(--gold); }
+    .hero-photo { display: block; width: 100%; height: auto; border: 1px solid #475577; border-radius: .35rem; }
+    .details { background: #e4eaff; border-bottom: 1px solid var(--line); }
     .detail-grid { display: grid; grid-template-columns: .8fr 1.25fr .75fr; }
-    .detail-grid > div { padding: 1.2rem clamp(1rem, 3vw, 2.25rem); border-left: 1px solid #a98c4e; }
+    .detail-grid > div { padding: 1.2rem clamp(1rem, 3vw, 2.25rem); border-left: 1px solid #c2cdef; }
     .detail-grid > div:first-child { border-left: 0; padding-left: 0; }
     .detail-grid strong { display: block; font-size: clamp(1.06rem, 2.5vw, 1.42rem); }
     .detail-grid span { display: block; font-size: .9rem; }
@@ -66,11 +66,14 @@
     .intro p, .agenda-intro, .attend p { font-size: 1.125rem; color: var(--muted); }
     .agenda-intro { max-width: 48rem; margin-top: 1rem; }
     .themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
-    .theme { padding: 1.4rem 1.25rem 1.5rem; border: 1px solid var(--line); border-top: 4px solid #3d806c; background: #fcfdf5; }
+    .theme { padding: 1.4rem 1.25rem 1.5rem; border: 1px solid var(--line); border-top: 4px solid #7088d8; background: #ffffff; }
     .theme h3 { font-size: 1.5rem; margin-bottom: .55rem; letter-spacing: -.03em; }
     .theme p { color: var(--muted); }
-    .organizers { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 1.5rem; padding: 0; margin: 1.7rem 0 0; list-style: none; }
-    .organizers li { padding: .8rem 0; border-top: 1px solid var(--line); }
+    .organizers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; margin: 1.7rem 0 0; list-style: none; }
+    .organizers li { padding: 1.25rem; border: 1px solid var(--line); border-radius: .5rem; background: #ffffff; }
+    .organizer-photo { display: block; width: 6rem; height: 6rem; margin-bottom: .85rem; border-radius: .45rem; object-fit: cover; background: #e9eefc; }
+    .organizers h3 a { text-decoration: none; }
+    .organizers h3 a:hover { text-decoration: underline; }
     .agenda { list-style: none; margin: 2rem 0 0; padding: 0; }
     .agenda li { display: grid; grid-template-columns: 5rem minmax(10rem, .42fr) 1fr; gap: .35rem 1.2rem; border-top: 1px solid var(--line); padding: .75rem 0; align-items: baseline; }
     .agenda span, .agenda p, .organizers span, .organizers p { color: var(--muted); }
@@ -82,10 +85,10 @@
       .agenda li { grid-template-columns: 4.3rem 1fr; }
       .agenda p { grid-column: 2; }
     }
-    .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #f5ebd8; }
+    .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #e9eefc; }
     .attend-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1.2rem clamp(2rem, 5vw, 5rem); }
     .attend .button { margin-top: 1.2rem; background: var(--ink); color: var(--paper); }
-    .attend .button:hover { background: #265052; }
+    .attend .button:hover { background: #314370; }
     footer { padding-block: 1.3rem; background: var(--ink); color: var(--paper); }
     .footer-layout { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
     @media (max-width: 50rem) {
@@ -99,7 +102,7 @@
       nav { padding-block: .78rem; align-items: flex-start; gap: .35rem .8rem; flex-direction: column; }
       .detail-grid { grid-template-columns: repeat(2, 1fr); }
       .detail-grid > div { padding: .8rem .7rem; }
-      .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #a98c4e; }
+      .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #c2cdef; }
       .themes { grid-template-columns: 1fr; }
       .organizers { grid-template-columns: 1fr; }
     }
@@ -163,13 +166,13 @@
       <section class="section" id="organizers" aria-labelledby="organizer-title">
         <h2 id="organizer-title">Organizers</h2>
         <ul class="organizers">
-          <li><h3>Bhawana Chhaglani</h3><span>Penn State University</span><p>Develops privacy-aware sensing for health and wellness. Her work includes ventilation and voice-health monitoring, along with ways to limit and measure sensitive disclosures from audio.</p></li>
-          <li><h3>Manas Satish Bedmutha</h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for well-being, with interests in giving users control over privacy and understanding bias in systems that sense behavior.</p></li>
-          <li><h3>Jason I. Hong</h3><span>Carnegie Mellon University · Human-Computer Interaction Institute</span><p>Studies usable security and privacy, ubiquitous computing, and responsible AI. His work includes tools that help people understand and manage privacy risks in mobile and connected devices.</p></li>
-          <li><h3>Tanusree Sharma</h3><span>Penn State University · College of Information Sciences and Technology</span><p>Directs the HIVE Lab and works on usable security, privacy, and AI governance, with an emphasis on communities whose needs are often overlooked in technology design.</p></li>
-          <li><h3>Adam J. Lee</h3><span>University of Pittsburgh · Department of Computer Science</span><p>Studies privacy and autonomy in connected sensing systems, including how shared sensing infrastructure can provide benefits while protecting the people it observes.</p></li>
-          <li><h3>Andrew Xu</h3><span>University of Pittsburgh</span><p>Studies privacy expectations and user autonomy in IoT and sensor-rich spaces, including equitable access to the benefits of sensed data.</p></li>
-          <li><h3>Nadir Weibel</h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for social well-being, with work on privacy controls and bias in systems that sense human behavior.</p></li>
+          <li><img class="organizer-photo" src="organizers/bhawana-chhaglani.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="../#people">Bhawana Chhaglani</a></h3><span>Penn State University</span><p>Develops privacy-aware sensing for health and wellness. Her work includes ventilation and voice-health monitoring, along with ways to limit and measure sensitive disclosures from audio.</p></li>
+          <li><img class="organizer-photo" src="organizers/manas-bedmutha.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://hxi.ucsd.edu/people/manas-bedmutha/">Manas Satish Bedmutha</a></h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for well-being, with interests in giving users control over privacy and understanding bias in systems that sense behavior.</p></li>
+          <li><img class="organizer-photo" src="organizers/jason-hong.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://www.hcii.cmu.edu/people/jason-hong">Jason I. Hong</a></h3><span>Carnegie Mellon University · Human-Computer Interaction Institute</span><p>Studies usable security and privacy, ubiquitous computing, and responsible AI. His work includes tools that help people understand and manage privacy risks in mobile and connected devices.</p></li>
+          <li><img class="organizer-photo" src="organizers/tanusree-sharma.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://ist.psu.edu/directory/tfs5747">Tanusree Sharma</a></h3><span>Penn State University · College of Information Sciences and Technology</span><p>Directs the HIVE Lab and works on usable security, privacy, and AI governance, with an emphasis on communities whose needs are often overlooked in technology design.</p></li>
+          <li><img class="organizer-photo" src="organizers/adam-lee.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://www.sci.pitt.edu/people/adam-j-lee">Adam J. Lee</a></h3><span>University of Pittsburgh · Department of Computer Science</span><p>Studies privacy and autonomy in connected sensing systems, including how shared sensing infrastructure can provide benefits while protecting the people it observes.</p></li>
+          <li><img class="organizer-photo" src="organizers/andrew-xu.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://calendar.pitt.edu/event/foundations-of-induction">Andrew Xu</a></h3><span>University of Pittsburgh</span><p>Studies privacy expectations and user autonomy in IoT and sensor-rich spaces, including equitable access to the benefits of sensed data.</p></li>
+          <li><img class="organizer-photo" src="organizers/nadir-weibel.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><h3><a href="https://hxi.ucsd.edu/people/nadir-weibel/">Nadir Weibel</a></h3><span>UC San Diego · Computer Science and Engineering and The Design Lab</span><p>Studies ubiquitous sensing for social well-being, with work on privacy controls and bias in systems that sense human behavior.</p></li>
         </ul>
       </section>
     </div>
