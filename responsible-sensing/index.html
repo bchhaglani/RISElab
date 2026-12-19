@@ -65,19 +65,24 @@
     .intro p + p { margin-top: .75rem; }
     .intro p, .agenda-intro, .attend p { font-size: 1.125rem; color: var(--muted); }
     .agenda-intro { max-width: 48rem; margin-top: 1rem; }
-    .themes, .agenda { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     .themes { margin-top: 2rem; }
-    .theme, .agenda li { padding: 1.4rem 1.25rem 1.5rem; border: 1px solid var(--line); border-top: 4px solid #7088d8; background: #ffffff; }
+    .theme { padding: 1.4rem 1.25rem 1.5rem; border: 1px solid var(--line); border-top: 4px solid #7088d8; background: #ffffff; }
     .theme h3 { font-size: 1.5rem; margin-bottom: .55rem; letter-spacing: -.03em; }
-    .theme p, .agenda p { color: var(--muted); }
+    .theme p { color: var(--muted); }
     .organizers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; margin: 1.7rem 0 0; list-style: none; }
     .organizers li { padding: 1.25rem; border: 1px solid var(--line); border-radius: .5rem; background: #ffffff; }
     .organizer-photo { display: block; width: 6rem; height: 6rem; margin-bottom: .85rem; border-radius: .45rem; object-fit: cover; background: #e9eefc; }
     .organizers h3 a { text-decoration: none; }
     .organizers h3 a:hover { text-decoration: underline; }
     .agenda-title { margin-top: 2rem; }
-    .agenda { list-style: none; margin: .8rem 0 0; padding: 0; }
-    .agenda h4 { margin: 0 0 .55rem; font-size: 1.2rem; line-height: 1.2; letter-spacing: -.02em; }
+    .agenda { width: 100%; margin-top: .8rem; border-collapse: collapse; }
+    .agenda th, .agenda td { border-bottom: 1px solid var(--line); padding: .75rem .7rem; text-align: left; vertical-align: top; }
+    .agenda tr > :first-child { padding-left: 0; }
+    .agenda tr > :last-child { padding-right: 0; }
+    .agenda thead th { font-size: .875rem; color: var(--muted); }
+    .agenda tbody th { width: 32%; line-height: 1.4; }
+    .agenda td { color: var(--muted); }
     .organizers span, .organizers p { color: var(--muted); }
     .organizers h3 { font-size: 1.12rem; margin: .2rem 0 .45rem; }
     .organizers span { display: block; font-size: .9rem; font-weight: 650; }
@@ -100,7 +105,7 @@
       .detail-grid { grid-template-columns: repeat(2, 1fr); }
       .detail-grid > div { padding: .8rem .7rem; }
       .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #c2cdef; }
-      .themes, .agenda { grid-template-columns: 1fr; }
+      .themes { grid-template-columns: 1fr; }
       .organizers { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -154,11 +159,16 @@
           <article class="theme"><h3>Evaluate</h3><p>How can we tell whether those protections work in practice?</p></article>
         </div>
         <h3 class="agenda-title" id="agenda-title">Agenda</h3>
-        <ol class="agenda" aria-labelledby="agenda-title">
-          <li><h4>Opening</h4><p>Meet the organizers and hear the questions that will guide the meet-up.</p></li>
-          <li><h4>Breakout discussions</h4><p>Join a group organized around a real-world scenario, such as smart glasses or smart speakers.</p></li>
-          <li><h4>Takeaways and concluding remarks</h4><p>Share what each group learned and compile the open questions and ideas that emerged.</p></li>
-        </ol>
+        <table class="agenda" aria-labelledby="agenda-title">
+          <thead>
+            <tr><th scope="col">Order</th><th scope="col">Activity</th><th scope="col">What to expect</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><th scope="row">Opening</th><td>Meet the organizers and hear the questions that will guide the meet-up.</td></tr>
+            <tr><td>2</td><th scope="row">Breakout discussions</th><td>Join a group organized around a real-world scenario, such as smart glasses or smart speakers.</td></tr>
+            <tr><td>3</td><th scope="row">Takeaways and concluding remarks</th><td>Compile the main takeaways, share open questions, and wrap up the meet-up.</td></tr>
+          </tbody>
+        </table>
       </section>
       <section class="section" id="organizers" aria-labelledby="organizer-title">
         <h2 id="organizer-title">Organizers</h2>
