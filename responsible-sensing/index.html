@@ -17,8 +17,8 @@
       --muted: #436162;
       --paper: #f6f7ed;
       --line: #ccd8ce;
-      --lime: #e4f578;
-      --mint: #b6e4d5;
+      --gold: #f4d88a;
+      --sand: #f2e2b9;
       --container: 72rem;
       font-family: "Aptos", "Segoe UI", system-ui, sans-serif;
       color: var(--ink);
@@ -32,28 +32,28 @@
     h1, h2, h3, p { margin: 0; }
     h1, h2, h3 { line-height: 1.1; }
     .container { width: min(100% - 3rem, var(--container)); margin-inline: auto; }
-    .skip { position: absolute; left: 1rem; top: -10rem; background: var(--lime); color: var(--ink); padding: .6rem 1rem; z-index: 5; }
+    .skip { position: absolute; left: 1rem; top: -10rem; background: var(--gold); color: var(--ink); padding: .6rem 1rem; z-index: 5; }
     .skip:focus { top: 1rem; }
     .masthead, .hero { background: var(--ink); color: var(--paper); }
     nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem 1.75rem; min-height: 4.5rem; border-bottom: 1px solid #42605d; }
     nav a { text-decoration: none; }
     nav a:hover, footer a:hover { text-decoration: underline; }
-    .home { color: var(--lime); font-weight: 800; }
+    .home { color: var(--gold); font-weight: 800; }
     .menu { display: flex; gap: clamp(.9rem, 3vw, 2rem); flex-wrap: wrap; font-size: .94rem; }
     .hero { overflow: hidden; }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.25rem); padding-block: clamp(3.25rem, 7vw, 6.25rem); }
     .hero-content { min-width: 0; }
-    .event-type { color: var(--mint); font-size: .87rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    .event-type { color: var(--sand); font-size: .87rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
     h1 { margin-top: 1.05rem; font-size: clamp(2.75rem, 6.3vw, 5.6rem); font-weight: 850; letter-spacing: -.075em; line-height: .98; }
-    h1 span { display: block; color: var(--lime); }
+    h1 span { display: block; color: var(--gold); }
     .subtitle { max-width: 31rem; margin-top: 1.65rem; color: #e9f4ec; font-size: clamp(1.12rem, 2.4vw, 1.55rem); line-height: 1.45; }
-    .button { display: inline-flex; align-items: center; min-height: 3rem; padding: .64rem 1.15rem; font-weight: 750; text-decoration: none; border-radius: .25rem; color: var(--ink); background: var(--lime); }
-    .button:hover { background: #f0fbb0; }
+    .button { display: inline-flex; align-items: center; min-height: 3rem; padding: .64rem 1.15rem; font-weight: 750; text-decoration: none; border-radius: .25rem; color: var(--ink); background: var(--gold); }
+    .button:hover { background: #ffe9ab; }
     .hero .button { margin-top: 1.8rem; }
     .hero-photo { display: block; width: 100%; height: auto; border: 1px solid #4c706a; border-radius: .35rem; }
-    .details { background: var(--lime); }
+    .details { background: var(--gold); }
     .detail-grid { display: grid; grid-template-columns: .8fr 1.25fr .75fr; }
-    .detail-grid > div { padding: 1.2rem clamp(1rem, 3vw, 2.25rem); border-left: 1px solid #9caa50; }
+    .detail-grid > div { padding: 1.2rem clamp(1rem, 3vw, 2.25rem); border-left: 1px solid #a98c4e; }
     .detail-grid > div:first-child { border-left: 0; padding-left: 0; }
     .detail-grid strong { display: block; font-size: clamp(1.06rem, 2.5vw, 1.42rem); }
     .detail-grid span { display: block; font-size: .9rem; }
@@ -82,7 +82,7 @@
       .agenda li { grid-template-columns: 4.3rem 1fr; }
       .agenda p { grid-column: 2; }
     }
-    .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #dbeee4; }
+    .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #f5ebd8; }
     .attend-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1.2rem clamp(2rem, 5vw, 5rem); }
     .attend .button { margin-top: 1.2rem; background: var(--ink); color: var(--paper); }
     .attend .button:hover { background: #265052; }
@@ -99,7 +99,7 @@
       nav { padding-block: .78rem; align-items: flex-start; gap: .35rem .8rem; flex-direction: column; }
       .detail-grid { grid-template-columns: repeat(2, 1fr); }
       .detail-grid > div { padding: .8rem .7rem; }
-      .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #9caa50; }
+      .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #a98c4e; }
       .themes { grid-template-columns: 1fr; }
       .organizers { grid-template-columns: 1fr; }
     }
