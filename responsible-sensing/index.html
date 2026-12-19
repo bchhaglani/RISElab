@@ -41,17 +41,16 @@
     .home { color: var(--lime); font-weight: 800; }
     .menu { display: flex; gap: clamp(.9rem, 3vw, 2rem); flex-wrap: wrap; font-size: .94rem; }
     .hero { overflow: hidden; }
-    .hero-grid { position: relative; padding-block: clamp(3.9rem, 8vw, 7.3rem) clamp(4.5rem, 9vw, 7.8rem); }
-    .hero-content { position: relative; z-index: 1; max-width: 44rem; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.25rem); padding-block: clamp(3.25rem, 7vw, 6.25rem); }
+    .hero-content { min-width: 0; }
     .event-type { color: var(--mint); font-size: .87rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
-    h1 { margin-top: 1.05rem; font-size: clamp(3.1rem, 8vw, 7.3rem); font-weight: 850; letter-spacing: -.075em; line-height: .98; }
+    h1 { margin-top: 1.05rem; font-size: clamp(2.75rem, 6.3vw, 5.6rem); font-weight: 850; letter-spacing: -.075em; line-height: .98; }
     h1 span { display: block; color: var(--lime); }
     .subtitle { max-width: 31rem; margin-top: 1.65rem; color: #e9f4ec; font-size: clamp(1.12rem, 2.4vw, 1.55rem); line-height: 1.45; }
     .button { display: inline-flex; align-items: center; min-height: 3rem; padding: .64rem 1.15rem; font-weight: 750; text-decoration: none; border-radius: .25rem; color: var(--ink); background: var(--lime); }
     .button:hover { background: #f0fbb0; }
     .hero .button { margin-top: 1.8rem; }
-    .signal { position: absolute; width: clamp(25rem, 48vw, 49rem); aspect-ratio: 1; right: -12%; top: 47%; transform: translateY(-50%); border-radius: 48%; background: repeating-radial-gradient(ellipse at 49% 50%, transparent 0 1.12rem, #82b9a8 1.14rem 1.19rem, transparent 1.21rem 1.42rem); opacity: .62; mask-image: linear-gradient(100deg, transparent, #000 30%, #000 75%, transparent 100%); }
-    .signal::after { content: ""; position: absolute; inset: 22%; border-radius: 50%; border: 1px solid var(--lime); transform: rotate(-26deg) scaleX(1.45); box-shadow: 0 0 2rem #e4f57840, inset 0 0 1rem #e4f57830; }
+    .hero-photo { display: block; width: 100%; height: auto; border: 1px solid #4c706a; border-radius: .35rem; }
     .details { background: var(--lime); }
     .detail-grid { display: grid; grid-template-columns: .8fr 1.25fr .75fr; }
     .detail-grid > div { padding: 1.2rem clamp(1rem, 3vw, 2.25rem); border-left: 1px solid #9caa50; }
@@ -90,14 +89,14 @@
     footer { padding-block: 1.3rem; background: var(--ink); color: var(--paper); }
     .footer-layout { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
     @media (max-width: 50rem) {
-      .signal { right: -30%; opacity: .37; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-photo { max-width: 39rem; }
       .intro, .attend-layout { grid-template-columns: 1fr; }
       .organizers { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 36rem) {
       .container { width: calc(100% - 2rem); }
       nav { padding-block: .78rem; align-items: flex-start; gap: .35rem .8rem; flex-direction: column; }
-      .signal { right: -66%; opacity: .26; }
       .detail-grid { grid-template-columns: repeat(2, 1fr); }
       .detail-grid > div { padding: .8rem .7rem; }
       .detail-grid > div:last-child { grid-column: 1 / -1; padding-left: 0; border: 0; border-top: 1px solid #9caa50; }
@@ -122,13 +121,13 @@
   <main id="main">
     <section class="hero" aria-labelledby="event-title">
       <div class="container hero-grid">
-        <div class="signal" aria-hidden="true"></div>
         <div class="hero-content">
           <p class="event-type">ACM CHI 2027 meet-up</p>
           <h1 id="event-title">Responsible <span>Sensing @ CHI</span></h1>
           <p class="subtitle">Building a community around privacy, agency, and trustworthy sensing</p>
           <a class="button" href="https://forms.gle/Xmcb4bVB3kWjGBWH9">Fill out the interest form</a>
         </div>
+        <img class="hero-photo" src="sensing-controls.webp" width="1160" height="773" alt="A smart speaker’s microphone mute button beside the illuminated indicator on a pair of smart glasses." fetchpriority="high">
       </div>
     </section>
     <div class="details">
