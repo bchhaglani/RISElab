@@ -74,17 +74,13 @@
     .organizer-photo { display: block; width: 6rem; height: 6rem; margin-bottom: .85rem; border-radius: .45rem; object-fit: cover; background: #e9eefc; }
     .organizers h3 a { text-decoration: none; }
     .organizers h3 a:hover { text-decoration: underline; }
-    .agenda { list-style: none; margin: 2rem 0 0; padding: 0; }
-    .agenda li { display: grid; grid-template-columns: 5rem minmax(10rem, .42fr) 1fr; gap: .35rem 1.2rem; border-top: 1px solid var(--line); padding: .75rem 0; align-items: baseline; }
-    .agenda span, .agenda p, .organizers span, .organizers p { color: var(--muted); }
-    .agenda span { font-variant-numeric: tabular-nums; }
+    .agenda-title { margin-top: 2rem; }
+    .agenda { list-style: none; margin: .8rem 0 0; padding: 0; }
+    .agenda li { border-top: 1px solid var(--line); padding: .75rem 0; }
+    .organizers span, .organizers p { color: var(--muted); }
     .organizers h3 { font-size: 1.12rem; margin: .2rem 0 .45rem; }
     .organizers span { display: block; font-size: .9rem; font-weight: 650; }
     .organizers p { margin-top: .5rem; }
-    @media (max-width: 42rem) {
-      .agenda li { grid-template-columns: 4.3rem 1fr; }
-      .agenda p { grid-column: 2; }
-    }
     .attend { padding-block: clamp(3.1rem, 7vw, 5rem); background: #e9eefc; }
     .attend-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1.2rem clamp(2rem, 5vw, 5rem); }
     .attend .button { margin-top: 1.2rem; background: var(--ink); color: var(--paper); }
@@ -156,11 +152,11 @@
           <article class="theme"><h3>Design</h3><p>How can sensing systems limit what they collect or expose while remaining useful?</p></article>
           <article class="theme"><h3>Evaluate</h3><p>How can we tell whether those protections work in practice?</p></article>
         </div>
-        <ol class="agenda" aria-label="90-minute meet-up agenda">
-          <li><span>10 min</span><strong>Opening questions</strong><p>Meet the organizers and hear the questions that frame the discussion.</p></li>
-          <li><span>20 min</span><strong>Breakout discussions</strong><p>Choose an Understand, Design, or Evaluate group and identify its most pressing challenges.</p></li>
-          <li><span>30 min</span><strong>Responsible Sensing Canvas</strong><p>Work across disciplines to map who is affected, what data is sensitive, and which protections and tests fit your scenario.</p></li>
-          <li><span>30 min</span><strong>Research priorities</strong><p>Compare the groups’ findings and prioritize open questions and opportunities to collaborate.</p></li>
+        <h3 class="agenda-title" id="agenda-title">Agenda</h3>
+        <ol class="agenda" aria-labelledby="agenda-title">
+          <li>Opening</li>
+          <li><strong>Breakout discussions organized by scenario</strong></li>
+          <li>Compiling takeaways and concluding remarks</li>
         </ol>
       </section>
       <section class="section" id="organizers" aria-labelledby="organizer-title">
